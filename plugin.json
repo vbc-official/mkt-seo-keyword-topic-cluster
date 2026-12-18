@@ -1,0 +1,17 @@
+{
+  "name": "mkt-seo-keyword-topic-cluster",
+  "displayName": "Nghiên cứu từ khóa và kiến trúc Cụm chủ đề SEO (Topic Cluster)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-seo-keyword-topic-cluster",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Nghiên cứu từ khóa và kiến trúc Cụm chủ đề SEO (Topic Cluster) - Thiết kế chiến lược nghiên cứu từ khóa theo ý định tìm kiếm (Search Intent) và xây dựng | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-seo-keyword-topic-cluster cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-seo-keyword-topic-cluster"
+  ]
+}
